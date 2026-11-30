@@ -37,7 +37,7 @@ class Codechef
 		            current=channel;
 		        }
 		    }
-			System.out.print(switches);
+			System.out.println(switches);
 		}
 	}
 }
