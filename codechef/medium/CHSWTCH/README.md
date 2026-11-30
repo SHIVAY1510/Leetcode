@@ -64,7 +64,7 @@ Output
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T16:08:47.666Z  
+**Submitted:** 2026-11-30T16:10:53.465Z  
 
 ```java
 import java.util.*;
@@ -106,7 +106,7 @@ class Codechef
 		            current=channel;
 		        }
 		    }
-			System.out.print(switches);
+			System.out.println(switches);
 		}
 	}
 }
