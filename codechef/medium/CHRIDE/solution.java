@@ -12,7 +12,7 @@ class Codechef
 		int P=sc.nextInt();
 		int M=sc.nextInt();
 		int rides =X;
-		if(X<=5){
+		if(X>=5){
 		    rides=X-1;
 		}
 		int cost=rides*P;
