@@ -75,7 +75,7 @@ Chef takes 6 rides, so one is free. He pays for $5$ rides: $5 \cdot 10 = 50$, an
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T15:16:45.379Z  
+**Submitted:** 2026-11-30T15:17:51.774Z  
 
 ```java
 import java.util.*;
@@ -92,7 +92,7 @@ class Codechef
 		int P=sc.nextInt();
 		int M=sc.nextInt();
 		int rides =X;
-		if(X<=5){
+		if(X>=5){
 		    rides=X-1;
 		}
 		int cost=rides*P;
