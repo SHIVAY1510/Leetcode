@@ -23,35 +23,20 @@ class Codechef
 		    int i=0,j=0;
 		    int current=1;
 		    int switches=0;
-		    while(i<n && j<m){
-		        if(f[i]<c[j]){
-		            if(current !=1){
-		                switches++;
-		                current=1;
-		            }
+		    while(i<n || j<m){
+		        int channel;
+		        if(j==m||(i<n && f[i]<c[j])){
+		            channel=1;
 		            i++;
 		        }else{
-		            if(current !=2){
-		                switches++;
-		                current=2;
-		            }
+		            channel=2;
 		            j++;
 		        }
-		    }
-		    while(i<n){
-		        if(current !=1){
+		        if(current !=channel){
 		            switches++;
-		            current=1;
+		            current=channel;
 		        }
-		        i++;
 		    }
-		       while(j<m){
-		        if(current !=2){
-		            switches++;
-		            current=2;
-		        }
-		        j++;
-		}
 			System.out.print(switches);
 		}
 	}
