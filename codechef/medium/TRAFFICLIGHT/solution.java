@@ -7,6 +7,15 @@ class Codechef
 	public static void main (String[] args) throws java.lang.Exception
 	{
 		// your code goes here
-
+		Scanner sc=new Scanner(System.in);
+		int R=sc.nextInt();
+		int G=sc.nextInt();
+		int T=sc.nextInt();
+		int rem=T%(G+R);
+		if(rem<G){
+		   System.out.println("GREEN");
+		}else{
+		    System.out.println("RED");
+		}
 	}
 }
