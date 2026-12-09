@@ -61,7 +61,7 @@ The light is green from time $0$ until time $3$, red from time $3$ until time $7
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:10:56.703Z  
+**Submitted:** 2026-12-09T15:18:46.486Z  
 
 ```java
 import java.util.*;
@@ -72,13 +72,12 @@ class Codechef
 {
 	public static void main (String[] args) throws java.lang.Exception
 	{
-		// your code goes here
-		Scanner sc=new Scanner(System.in);
-		int R=sc.nextInt();
-		int G=sc.nextInt();
-		int T=sc.nextInt();
-		int rem=T%(G+R);
-		if(rem<G){
+	    BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        String[] s = br.readLine().trim().split("\\s+");
+        int G = Integer.parseInt(s[0]);
+        int R = Integer.parseInt(s[1]);
+        int T = Integer.parseInt(s[2]);
+		if(T % (G + R) < G){
 		   System.out.println("GREEN");
 		}else{
 		    System.out.println("RED");
