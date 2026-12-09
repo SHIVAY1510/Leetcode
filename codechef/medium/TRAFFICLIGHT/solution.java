@@ -12,10 +12,10 @@ class Codechef
 		int G=sc.nextInt();
 		int T=sc.nextInt();
 		int rem=T%(G+R);
-		if(rem<G){
-		   System.out.println("GREEN");
+		if(rem>=G){
+		   System.out.println("RED");
 		}else{
-		    System.out.println("RED");
+		    System.out.println("GREEN");
 		}
 	}
 }
