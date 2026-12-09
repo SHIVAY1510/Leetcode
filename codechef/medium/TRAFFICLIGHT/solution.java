@@ -12,9 +12,9 @@ class Codechef
         int R = Integer.parseInt(s[1]);
         int T = Integer.parseInt(s[2]);
 		if(T % (G + R) < G){
-		   System.out.println("RED");
+		   System.out.println("GREEN");
 		}else{
-		    System.out.println("GREEN");
+		    System.out.println("RED");
 		}
 	}
 }
