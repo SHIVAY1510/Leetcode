@@ -61,7 +61,7 @@ The light is green from time $0$ until time $3$, red from time $3$ until time $7
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T14:59:15.451Z  
+**Submitted:** 2026-12-09T15:00:27.443Z  
 
 ```java
 import java.util.*;
