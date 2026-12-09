@@ -61,7 +61,7 @@ The light is green from time $0$ until time $3$, red from time $3$ until time $7
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:15:53.018Z  
+**Submitted:** 2026-12-09T15:19:02.855Z  
 
 ```java
 import java.util.*;
@@ -78,9 +78,9 @@ class Codechef
         int R = Integer.parseInt(s[1]);
         int T = Integer.parseInt(s[2]);
 		if(T % (G + R) < G){
-		   System.out.println("RED");
+		   System.out.println("GREEN");
 		}else{
-		    System.out.println("GREEN");
+		    System.out.println("RED");
 		}
 	}
 }
