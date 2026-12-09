@@ -11,7 +11,8 @@ class Codechef
 		int R=sc.nextInt();
 		int G=sc.nextInt();
 		int T=sc.nextInt();
-		int rem=T%(G+R);
+		int c=G+R;
+		int rem=T%c;
 		if(rem>=G){
 		   System.out.println("RED");
 		}else{
